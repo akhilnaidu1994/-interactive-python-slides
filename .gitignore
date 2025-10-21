@@ -37,8 +37,8 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Streamlit
-.streamlit/
+# Streamlit - Allow config but ignore secrets
+.streamlit/secrets.toml
 
 # Logs
 *.log
